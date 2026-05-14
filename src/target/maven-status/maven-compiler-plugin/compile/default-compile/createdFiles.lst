@@ -1,0 +1,11 @@
+com\projeto\taskshare\model\Tarefa.class
+com\projeto\taskshare\controller\TarefaController.class
+com\projeto\taskshare\repository\TarefaRepository.class
+com\projeto\taskshare\dto\AtualizarStatusTarefaRequest.class
+com\projeto\taskshare\model\Usuario.class
+com\projeto\taskshare\service\TarefaService.class
+com\projeto\taskshare\service\UsuarioService.class
+com\projeto\taskshare\enums\StatusTarefa.class
+com\projeto\taskshare\repository\UsuarioRepository.class
+com\projeto\taskshare\controller\UsuarioController.class
+com\projeto\taskshare\TaskShareApplication.class
